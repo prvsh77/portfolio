@@ -43,7 +43,7 @@ const About: React.FC<AboutProps> = ({ aboutRef }) => {
           <p>
             My journey in tech has been driven by curiosity and a constant desire to learn. 
             I thrive in collaborative environments where innovation meets execution, and I&apos;m 
-            always excited to take on new challenges that push the boundaries of what&apos;s possible.r—through code—unique, and innovative solutions
+            always excited to take on new challenges that push the boundaries of what&apos;s possible —through code—unique, and innovative solutions
             to complex problems.
           </p>
 
@@ -52,19 +52,6 @@ const About: React.FC<AboutProps> = ({ aboutRef }) => {
             on your team, I am{" "}
             <a href="mailto:yashrajgupta6826@gmail.com">available for hire.</a>
           </p>
-
-          <p>
-            Here is an up-to-date list of my most recently used technologies:
-          </p>
-
-          <ul className="about__techList">
-            <li>Javascript (ES6+)/TypeScript</li>
-            <li>React</li>
-            <li>Next.js 13</li>
-            <li>Express.js (MongoDB)</li>
-            <li>Firebase</li>
-            <li>Ruby on Rails</li>
-          </ul>
 
           <span className="extra-info">
             DO YOU HAVE A COOL WEBSITE OR APPLICATION IN MIND? <br />I WOULD LOVE TO{" "}
