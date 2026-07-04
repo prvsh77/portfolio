@@ -10,7 +10,7 @@ describe('<About />', () => {
   it('contains name', () => {
     cy.mount(<About />)
     cy.get('.about__content')
-    .should('contain.text', 'Yashraj Gupta Kaosisochukwu')
+    .should('contain.text', 'M Prashant Rao')
   });
   
   it('contains image', () => {

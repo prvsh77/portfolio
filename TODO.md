@@ -1,0 +1,4 @@
+- [x] Tune hover responsiveness in `components/hero/GlobalParticlesOverlay.tsx` for subtle/soft effect
+- [x] Keep particles small + colorful while preserving performance
+- [x] Verify overlay layering and that content remains clickable (pointerEvents none)
+- [ ] Run build/test (if available)

@@ -27,28 +27,28 @@ const ExperienceSection: React.FC<experienceProps> = ({ experienceRef }) => {
 
   const experiences = [
     {
-      title: "Associate AI/ML Engineer",
-      company: "AP Moller Maersk",
-      location: "Bangalore, India",
-      period: "2024 - Present",
-      description: "Designed and implemented multi-agent frameworks leveraging Agno and custom orchestration layers, where agentscould autonomously retrieve data, exchange knowledge, and coordinate actions using A2A protocols, AGUI, and Lovable, resulting in more adaptive and intelligent workflows.Built AI solutions across document intelligence pipelines, including OCR-based document reading, PII detection and anonymization, knowledge extraction, and real-time language translation, significantly reducing manual processing overhead.React-workflow was used to create interactive, graph-based data flow visualizations that improved observability in pipelines for Azure Data Lake Storage.Deployed scalable microservices and applications using Azure Kubernetes Service (AKS), integrated with CI/CD piplines, and utilized PostgreSQL and MySQL for persistent storage.",
-      skills: ["React", "Node.js", "AWS", "TypeScript", "PostgreSQL","Langgraph","Langchain","CrewAI","Ray","ANN","Agno","AGUI","Lovable","Python","Java","Fastapi","Docker","Kubernetes"]
-    },
-    {
-      title: "Full Stack Developer",
-      company: "Mikado solutions",
+      title: "AI Data Curation & Computer Vision Associate",
+      company: "Klatch Technologies",
       location: "Remote",
-      period: "2022 - 2023",
-      description: "Developed a full-featured e-commerce web application allowing users to buy and sell student/ academic projects, including product listings, payments, search, and user profiles. Worked as part of an agile team, engaged in sprint planning, did peer code review, and deployed the app into production. Implemented CI/CD pipeline",
-      skills: ["React.js", "Python", "Docker", "MongoDB", "Redis","Payment Integration","Client Interactions"]
+      period: "Feb 2026",
+      description: "Contributed to the development of computer vision solutions by curating, annotating, and validating large-scale agricultural image datasets. Performed data preprocessing, quality assurance, and consistency checks to improve dataset reliability for supervised machine learning models while collaborating with the AI team to maintain high annotation standards.",
+      skills: ["Computer Vision", "Data Curation", "Image Annotation", "Model Training"]
     },
     {
-      title: "Frontend Developer",
-      company: "Sellular Networks",
-      location: "Austin, TX",
-      period: "2022 - 2024",
-      description: "Conceived and developed a secure and scalable payment system allowing users to purchase event tickets and manage their payments easily. Integrated payment gateways (Razorpay) and implemented transaction logs, refunds and e-mail confirmations. Developed role-related dashboards for the event organizer and participant to manage events, review analytics, and view payments.",
-      skills: ["JavaScript", "React", "CSS3", "Figma", "REST APIs","Nodejs"]
+      title: "Software Developer Intern",
+      company: "Unitech Labs",
+      location: "Bengaluru, India",
+      period: "Mar 2025",
+      description: "Developed and maintained Python-based modules supporting machine learning workflows and backend data processing. Assisted in designing efficient data pipelines, automating repetitive tasks, and optimizing data transformation processes to improve overall application performance and support model development.",
+      skills: ["Python", "Machine Learning", "Data Processing", "Pipelines"]
+    },
+    {
+      title: "Web Development Associate",
+      company: "InternPe",
+      location: "Remote",
+      period: "Jul 2024",
+      description: "Designed and implemented responsive web interfaces using HTML, CSS, and JavaScript while contributing to frontend feature development. Focused on building reusable UI components, improving website responsiveness, enhancing user experience, and collaborating with the development team to deliver clean and maintainable code.",
+      skills: ["HTML", "CSS", "JavaScript", "Responsive UI"]
     }
   ];
 
@@ -68,7 +68,7 @@ const ExperienceSection: React.FC<experienceProps> = ({ experienceRef }) => {
                          <h2 style={{fontSize:"1.75rem",fontWeight:"800",marginBottom:"20px"}}>Experience</h2>
         </div>
         <div>
-                         <h4 className='years'>-<span className='years'> 2+ </span><span className='years'> years of experience </span></h4>
+                         <h4 className='years'>-<span className='years'> AI, ML, and web development </span><span className='years'> experience </span></h4>
 </div></div>
 
         {/* Timeline */}

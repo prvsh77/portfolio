@@ -21,6 +21,10 @@
   --shadow-light: rgba(192, 198, 200, 0.074);
   --carousel-shadow: #001a383f;
   --loading: rgb(253, 255, 255);
+  --glass-bg: 253, 255, 255;
+  --glass-border: 255, 255, 255;
+  --liquid-color-1: 0, 112, 243;
+  --liquid-color-2: 86, 203, 249;
 }
 
 :root.dark {
@@ -41,6 +45,10 @@
   --shadow-light: rgb(0, 19, 25);
   --carousel-shadow: rgba(0, 19, 25, 0.643);
   --loading: rgb(0, 173, 231);
+  --glass-bg: 15, 17, 19;
+  --glass-border: 255, 255, 255;
+  --liquid-color-1: 0, 148, 198;
+  --liquid-color-2: 0, 173, 231;
 }
 
 $theme: var(--theme);

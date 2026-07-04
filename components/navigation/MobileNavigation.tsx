@@ -44,7 +44,7 @@ const MobileNavigation = () => {
 
   useEffect(() => {
     setDarkMode(
-      !!JSON.parse(localStorage?.getItem("okoye-charles-web-config") || "{}")
+      !!JSON.parse(localStorage?.getItem("prashant-rao-web-config") || "{}")
         ?.darkMode
     );
     const observer = new IntersectionObserver(
@@ -155,7 +155,7 @@ const MobileNavigation = () => {
          <li>
             <a
             className={`navigation__linkResume ${isDarkMode ? ' navigation__linkResume--dark' : ''}`}
-              href="https://www.linkedin.com/in/yashraj-gupta-803282251/"
+              href="https://www.linkedin.com/in/prvshrvo/"
               target="_blank"
               rel="noopener noreferrer"
               style={{

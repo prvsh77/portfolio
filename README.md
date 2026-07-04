@@ -45,7 +45,7 @@
 
 ### My Portfolio
 
-This website serves as a collection of my most recent, expertly crafted, and innovative projects as well as a base of knowlegde concerning the abouts of the creator... **Yashraj Gupta**.
+This website serves as a collection of my most recent, expertly crafted, and innovative projects as well as a base of knowlegde concerning the abouts of the creator... **M Prashant Rao**.
 
 <div align="center">
   <img  width="1000" alt="portfolio" src="./public/assets/app.jpg">
@@ -73,7 +73,7 @@ Here is the [live link](https://portfolio-website-yc1r.vercel.app) of my portfol
 
 ### Clone-Locally
 
-- Enter this url: [https://github.com/Yashu6826/Portfolio-website](https://github.com/Yashu6826/Portfolio-website) in your web browser.
+- Enter this url: [https://github.com/prvsh77/Portfolio-website](https://github.com/prvsh77/Portfolio-website) in your web browser.
 - Once opened navigate to the top left level of the project a green code download button will be visible on the righthand side.
 - Select download Zip option from drop down menu.
 - Once the download is complete you will be able to access my project locally.
@@ -140,13 +140,13 @@ Distributed under the [MIT](./LICENSE) License.
 
 ## Contact
 
-### Yashraj Gupta
+### M Prashant Rao
 
  <div align="center">
- <a href="https://www.linkedin.com/in/yashraj-gupta-803282251/"><img src="https://img.shields.io/badge/linkedin-%230070f3.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"></a> 
+ <a href="https://www.linkedin.com/in/prvshrvo/"><img src="https://img.shields.io/badge/linkedin-%230070f3.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"></a> 
  
- <a href="https://github.com/Yashu6826"><img src="https://img.shields.io/badge/github-%230070f3.svg?style=for-the-badge&logo=github&logoColor=white" alt="Github"></a> 
- <a href="mailto:yashrajgupta6826@gmail.com"><img src="https://img.shields.io/badge/Gmail-0070f3?style=for-the-badge&logo=gmail&logoColor=white" alt="Linkedin"></a>
+ <a href="https://github.com/prvsh77"><img src="https://img.shields.io/badge/github-%230070f3.svg?style=for-the-badge&logo=github&logoColor=white" alt="Github"></a> 
+ <a href="mailto:mprashantrao9@gmail.com"><img src="https://img.shields.io/badge/Gmail-0070f3?style=for-the-badge&logo=gmail&logoColor=white" alt="Linkedin"></a>
  </div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

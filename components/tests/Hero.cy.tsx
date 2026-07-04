@@ -9,8 +9,8 @@ describe("<Hero />", () => {
   it("contains headers", () => {
     cy.mount(<Hero />);
     cy.get("h1").should("have.text", "Hi, my name is");
-    cy.get("h2").should("have.text", "Yashraj Gupta.");
-    cy.get("h3").should("have.text", "I embrace the digital world.");
+    cy.get("h2").should("have.text", "M Prashant Rao.");
+    cy.get("h3").should("have.text", "I build AI-driven software systems.");
   });
   
   it("has call to action", () => {

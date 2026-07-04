@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Section from "../main/Section";
 import Image from "next/image";
 import { a, useTrail } from "@react-spring/web";
@@ -35,24 +35,13 @@ const About: React.FC<AboutProps> = ({ aboutRef }) => {
       <a.div className="about__container" style={springs[1]}>
         <article className="about__content">
           <p>
-            I&apos;m a passionate developer who loves crafting elegant solutions to complex problems. 
-            With expertise in modern web technologies, I specialize in building scalable applications 
-            that deliver exceptional user experiences.
+            I&apos;m M Prashant Rao, a B.Tech Computer Science student based in Bengaluru with a passion for building intelligent systems that solve real-world problems. My interests span Machine Learning, Generative AI, Natural Language Processing, Computer Vision, and Large Language Models, where I enjoy transforming complex ideas into practical applications. I have experience developing AI-powered solutions using RAG pipelines, NLP workflows, vector embeddings, prompt engineering, and modern development tools, while continuously exploring the foundations behind intelligent systems. Beyond development, I am deeply interested in Agentic AI, multimodal systems, open-source innovation, and the future of human-AI collaboration. I believe the next generation of software will be AI-native, and I am constantly learning, experimenting, and building projects that move toward that future. Whether it&apos;s contributing to open source, creating AI-driven products, or exploring emerging technologies, I&apos;m always excited to take on new challenges and turn ambitious ideas into reality.
           </p>
 
           <p>
-            My journey in tech has been driven by curiosity and a constant desire to learn. 
-            I thrive in collaborative environments where innovation meets execution, and I&apos;m 
-            always excited to take on new challenges that push the boundaries of what&apos;s possible —through code—unique, and innovative solutions
-            to complex problems.
+            If my portfolio interests you, or you need an enthusiastic developer on your team, I am{" "}
+            <a href="mailto:mprashantrao9@gmail.com">available for hire.</a>
           </p>
-
-          <p>
-            If my portfolio interests you, or you need an enthusiastic developer
-            on your team, I am{" "}
-            <a href="mailto:yashrajgupta6826@gmail.com">available for hire.</a>
-          </p>
-
           <span className="extra-info">
             DO YOU HAVE A COOL WEBSITE OR APPLICATION IN MIND? <br />I WOULD LOVE TO{" "}
             <a href="#contact">HEAR ABOUT IT</a>
@@ -60,7 +49,7 @@ const About: React.FC<AboutProps> = ({ aboutRef }) => {
         </article>
         <div className="about__image">
           <Image
-            src="/yashraj_pic_img.jpg"
+            src="/prashant_pic_img.jpg"
             width={500}
             height={500}
             alt="Headshot"

@@ -35,11 +35,10 @@
     p {
       --dynamic-fade-color: var(--accent-light);
 
-      background-color: $theme-light;
+      @include liquid-glass;
       padding: 1rem;
       border-radius: 0.25rem;
       position: relative;
-      transition: box-shadow 0.15s ease, background-color 0.25s ease;
 
       &::before {
         position: absolute;
@@ -179,13 +178,6 @@ Below are the styles for the light mode
       p {
         --dynamic-border-color: var(--accent);
         --dynamic-fade-color: transparent;
-
-        box-shadow: 0 0 0 0.05rem $shadow;
-        background: $theme-light;
-
-        &:hover {
-          box-shadow: 0 0 0 0.05rem $shadow, 0 0 0.75rem $shadow-light;
-        }
       }
 
       .featuredProject__techStack li {

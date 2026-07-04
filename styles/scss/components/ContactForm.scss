@@ -13,6 +13,7 @@
   padding: 1rem;
   box-shadow: $inspect;
   background-color: $header-scroll;
+
   border-radius: 0.25rem;
   width: 100%;
   max-width: 30rem;
@@ -21,6 +22,8 @@
   gap: 1rem;
   position: relative;
   transition: background-color 0.25s ease, box-shadow 0.25s ease;
+
+
 
   > .error,
   > .success {
@@ -114,6 +117,8 @@
 
     background-color: $theme;
     box-shadow: 0 0 0 0.025rem $accent-light;
+
+
 
     :is(input, textarea) {
       background-color: $theme-light;
